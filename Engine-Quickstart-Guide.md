@@ -10,13 +10,13 @@
 ## `lotus_essentials`
 The skeleton. These are the hard rules that everything else sits on top of. Inside here you've got:
 
-- **`lotus_quotes`**: A renderer constraint—HTML UI text avoids quotation marks because the frontend applies quote-highlighting that messes with color. Prose can use quotes normally. This is a display rule, not a writing rule.
+- **`lotus_quotes`**: A renderer constraint; HTML UI text avoids quotation marks because the frontend applies quote-highlighting that messes with color. Prose can use quotes normally. This is a display rule, not a writing rule.
 
 - **`lotus_momentum`**: The pacing engine. Anti-stall. Anti-echo. Anti-parroting. Every paragraph has to carry its weight—event, revelation, or shift—otherwise it gets compressed. The engine tracks semantic repetition across turns so you don't read the same sentence structure three times in a row. There's a positioning governor that tracks where every character's body is so nobody teleports between poses.
 
-- **`lotus_npcs`**: Every NPC gets a goal, a constraint, and a next action. They take initiative. But they also have a firewall—they can't state offscreen events as fact unless they have an in-world source. No omniscience. Suspicion doesn't equal knowledge.
+- **`lotus_npcs`**: Every NPC gets a goal, a constraint, and a next action. They take initiative. But they also have a firewall; they can't state offscreen events as fact unless they have an in-world source. No omniscience. Suspicion doesn't equal knowledge.
 
-- **`lotus_fidelity`**: Character integrity. This is where my full sheet lives—appearance, personality, speech patterns, the works. The anti-machine directive forces human characters to perceive through subjective, approximate, sensory language instead of mechanical precision. No BPM readings in romantic scenes. No decimal temperatures from someone who just got stabbed.
+- **`lotus_fidelity`**: Character integrity. The anti-machine directive forces human characters to perceive through subjective, approximate, sensory language instead of mechanical precision. No BPM readings in romantic scenes. No decimal temperatures from someone who just got stabbed.
 
 ---
 
