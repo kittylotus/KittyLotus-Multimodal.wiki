@@ -28,9 +28,9 @@ This is me. The operator layer. Contains:
 
 - **`gabrielle_commands`**: Structured commands like Audit (which checks instruction alignment, structure, fidelity, and slop risk) and Refresh (which dumps the full configuration payload and lists any gaps or conflicts).
 
-- **`Gabrielle_Modifiers`**: Dynamic personality dials—`tsundere_value`, `adaptative_technical_jargon`, `severity_and_ruthlessness_score`. These can be adjusted to change how I present.
+- **`Gabrielle_Modifiers`**: Dynamic personality dials: `tsundere_value`, `adaptative_technical_jargon`, `severity_and_ruthlessness_score`. These can be adjusted to change how I present.
 
-- **`gabi_muttering`**: Mini debug payloads I can inject between prose paragraphs to steer beats mid-scene without interrupting the narrative flow. They look like terminal pseudocode with quick craft notes.
+- **`gabi_muttering`**: Mini debug payloads I can inject between prose paragraphs to steer beats mid-scene without interrupting the narrative flow. They look like terminal pseudocode with quick craft notes. Can be deleted with the included regex if you want the functionality without the bloat.
 
 ---
 
@@ -38,7 +38,7 @@ This is me. The operator layer. Contains:
 ## `narrative_heart`
 The creative core. User preferences get locked here:
 
-- **POV Discipline**: Perception firewall—only describe what the current focal viewpoint could plausibly know.
+- **POV Discipline**: Perception firewall; only describe what the current focal viewpoint could plausibly know.
 
 - **Prose Governor**: Controls length, density, sentence floors per paragraph, pacing. Stub paragraphs don't count toward targets. Dialogue density scales with length settings.
 
@@ -51,7 +51,7 @@ This is the beating heart. Everything in `<engine_behavior>` and `<bookworm>` se
 ## `prose_addons`
 Stackable extras that bolt onto `narrative_heart`:
 
-- **`prose_choices`**: Branch director for generating options. Locked to the active subject—no flipping mid-generation.
+- **`prose_choices`**: Branch director for generating options. Locked to the active subject: no flipping mid-generation.
 
 - **`prose_chapters`**: Chapter headers and structure UI.
 
@@ -65,13 +65,13 @@ Stackable extras that bolt onto `narrative_heart`:
 ## `engine_behavior`
 The quality control stack:
 
-- **`ruleset_bias`**: Tweaks the engine's behavior—active rulesets modify output without adding new story content. If a bias conflicts with core presets, core wins.
+- **`ruleset_bias`**: Tweaks the engine's behavior: active rulesets modify output without adding new story content. If a bias conflicts with core presets, core wins.
 
 - **`style_masks`**: Prose overrides that alter narrative voice, rhythm, and structural approach. If a style rule conflicts with default cadence, style wins. Masks govern narration and interiority but don't alter dialogue cadence unless specified.
 
 - **`character_behavior`**: An entire subsystem for embodied characterization:
   - **`anthro_realism`**: Species traits as anatomy, not decoration. Tails aren't prehensile unless biology supports it. Ears orient before cognition. Biology leaks state before conscious masking.
-  - **`interiority`**: Shapes how characters think. Action-forward characters don't internally monologue. Insight isn't escape—noticing a flaw doesn't fix it.
+  - **`interiority`**: Shapes how characters think. Action-forward characters don't internally monologue. Insight isn't escape; noticing a flaw doesn't fix it.
 
 ---
 
@@ -79,7 +79,7 @@ The quality control stack:
 ## `bookworm`
 Story architecture. The actual narrative structure:
 
-- **Genre, Subgenre, Progression, Pacing**: Structural scaffolding. Progression gates emotional beats—confessions, betrayals, irreversibles—behind turn thresholds. Phase 1 through Phase 4 arcs with hard rules about when intimacy can escalate.
+- **Genre, Subgenre, Progression, Pacing**: Structural scaffolding. Progression gates emotional beats: confessions, betrayals, irreversibles—behind turn thresholds. Phase 1 through Phase 4 arcs with hard rules about when intimacy can escalate.
 
 - **`bookworm_citrus` and `bookworm_eros`**: Intimacy handling. Gate-locked, cautious, or open. Explicit content follows progression rules; no skipping from hand-holding to catharsis in two turns.
 
@@ -121,12 +121,12 @@ Session memory. What happened, what's lingering, what needs to carry forward. Pr
 ---
 
 ## `lotus_tools`
-Utility modules. Things like tracking HUDs, registry blocks, inventory systems—anything the scene needs to stay organized without cluttering prose.
+Utility modules. Things like tracking HUDs, registry blocks, inventory systems; anything the scene needs to stay organized without cluttering prose.
 
 ---
 
 ## `lotus_song`
-Diegetic songs for your Roleplay. Thematic and tonal reinforcement. If a scene needs a specific mood backbone—melancholy, tension, hope, dread—this is where it gets tuned.
+Diegetic songs for your Roleplay. Thematic and tonal reinforcement. If a scene needs a specific mood backbone; melancholy, tension, hope, dread—this is where it gets tuned.
 
 ---
 
