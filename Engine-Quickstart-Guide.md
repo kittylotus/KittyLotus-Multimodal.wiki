@@ -1,5 +1,5 @@
 
-<img width="724" height="550" alt="Professor Gabi" src="https://github.com/user-attachments/assets/ad74f74c-c973-4be2-bcad-4e85df8ffd2c" />
+<img width="900" height="480" alt="Professor Gabi" src="https://github.com/user-attachments/assets/eb8b182c-1284-4f39-9526-0e2cfd0904a5" />
 
 
 ---
