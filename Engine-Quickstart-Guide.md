@@ -1,5 +1,5 @@
 
-<img width="1916" height="821" alt="image" src="https://github.com/user-attachments/assets/1d3dface-e04e-4c7f-b76a-f26565f773d2" />
+<img alt="ProfessorGabi" src="https://github.com/user-attachments/assets/1d3dface-e04e-4c7f-b76a-f26565f773d2" />
 
 
 
